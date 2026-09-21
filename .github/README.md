@@ -4,8 +4,14 @@ An [Adobe Experience Manager Edge Delivery Services](https://www.aem.live/) proj
 
 ## Environments
 
-- Preview: https://main--vibrantdolphin12101--aemsitestrial.aem.page/
-- Live: https://main--vibrantdolphin12101--aemsitestrial.aem.live/
+URLs follow the pattern `https://<branch>--<repo>--<org>.aem.page` (preview) and `.aem.live` (live). Example, for this trial instance:
+
+```
+Preview: https://main--vibrantdolphin12101--aemsitestrial.aem.page/
+Live: https://main--vibrantdolphin12101--aemsitestrial.aem.live/
+```
+
+> This project runs on the [aem.live 30-day trial](https://www.aem.live/developer/ue-trial). The sandbox (AEM Author, and the URLs above) is deleted 30 days after signup — everything committed to this repo survives, but the environments themselves will need to be recreated and the URLs above will change.
 
 ## Blocks
 
