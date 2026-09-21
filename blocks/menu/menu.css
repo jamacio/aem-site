@@ -1,0 +1,102 @@
+.menu .menu-nav {
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-s);
+}
+
+.menu .menu-nav > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu .menu-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu .menu-nav li {
+  position: relative;
+}
+
+.menu .menu-nav a {
+  display: block;
+  padding: 8px 24px 8px 0;
+  color: currentcolor;
+  text-decoration: none;
+}
+
+.menu .menu-nav a:hover {
+  text-decoration: underline;
+}
+
+.menu .menu-nav .menu-drop-toggle {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menu .menu-nav .menu-drop-toggle::before {
+  content: '';
+  display: block;
+  margin: auto;
+  width: 8px;
+  height: 8px;
+  border: 2px solid currentcolor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.menu .menu-nav .menu-drop[aria-expanded='true'] > .menu-drop-toggle::before {
+  transform: rotate(225deg);
+}
+
+.menu .menu-nav .menu-drop > ul {
+  display: none;
+  flex-direction: column;
+  margin-left: 16px;
+}
+
+.menu .menu-nav .menu-drop[aria-expanded='true'] > ul {
+  display: flex;
+}
+
+.menu .menu-error {
+  margin: 0;
+  color: var(--text-color);
+}
+
+@media (width >= 900px) {
+  .menu .menu-nav > ul {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .menu .menu-nav .menu-drop > ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 2;
+    min-width: 200px;
+    padding: 12px 16px;
+    background-color: var(--light-color);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+  }
+
+  .menu .menu-nav .menu-drop .menu-drop > ul {
+    top: 0;
+    left: 100%;
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "definitions": [
+    {
+      "title": "Menu",
+      "id": "menu",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Menu",
+              "model": "menu"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "menu",
+      "fields": [
+        {
+          "component": "number",
+          "valueType": "number",
+          "name": "categoryId",
+          "label": "Category ID",
+          "value": 84
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "endpoint",
+          "label": "GraphQL Endpoint",
+          "description": "Leave empty to use the default commerce GraphQL endpoint"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

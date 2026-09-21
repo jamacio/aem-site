@@ -1,0 +1,10 @@
+{
+  "mappings": [
+    "/content/2026/39/vibrantdolphin12101/:/",
+    "/content/2026/39/vibrantdolphin12101/configuration:/.helix/config.json",
+    "/content/2026/39/vibrantdolphin12101/metadata:/metadata.json"
+  ],
+  "includes": [
+    "/content/2026/39/vibrantdolphin12101/"
+  ]
+}
