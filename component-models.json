@@ -219,18 +219,12 @@
     "id": "menu",
     "fields": [
       {
-        "component": "number",
-        "valueType": "number",
-        "name": "categoryId",
-        "label": "Category ID",
-        "value": 84
-      },
-      {
-        "component": "text",
+        "component": "richtext",
         "valueType": "string",
-        "name": "endpoint",
-        "label": "GraphQL Endpoint",
-        "description": "Leave empty to use the default commerce GraphQL endpoint"
+        "name": "menuContent",
+        "label": "Menu content",
+        "description": "Generated automatically by the category sync script (tools/menu-sync). Do not edit by hand — changes are overwritten on the next sync.",
+        "value": ""
       }
     ]
   }
