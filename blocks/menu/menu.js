@@ -1,5 +1,5 @@
-const DEFAULT_ENDPOINT = 'https://84ab-2804-7f0-b9c3-7e32-b3bf-c667-6801-495.ngrok-free.app/graphql';
-const DEFAULT_CATEGORY_ID = 84;
+const DEFAULT_ENDPOINT = 'https://4462-2804-7f0-b9c3-7e32-4ea4-c3b5-219d-94c8.ngrok-free.app/graphql';
+const DEFAULT_CATEGORY_ID = 2;
 
 const CATEGORY_MENU_QUERY = `
   query GetCategories($id: Int!) {
@@ -32,7 +32,7 @@ const CATEGORY_MENU_QUERY = `
 
 /**
  * Reads the key/value config table the author can place inside the block
- * (e.g. "Category ID" / "84", "Endpoint" / "https://...").
+ * (e.g. "Category ID" / "2", "Endpoint" / "https://...").
  * @param {Element} block The menu block element
  */
 function readConfig(block) {

@@ -233,5 +233,31 @@
         "description": "Leave empty to use the default commerce GraphQL endpoint"
       }
     ]
+  },
+  {
+    "id": "products",
+    "fields": [
+      {
+        "component": "number",
+        "valueType": "number",
+        "name": "categoryId",
+        "label": "Category ID",
+        "value": 2
+      },
+      {
+        "component": "number",
+        "valueType": "number",
+        "name": "pageSize",
+        "label": "Page Size",
+        "value": 12
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "endpoint",
+        "label": "GraphQL Endpoint",
+        "description": "Leave empty to use the default commerce GraphQL endpoint"
+      }
+    ]
   }
 ]
